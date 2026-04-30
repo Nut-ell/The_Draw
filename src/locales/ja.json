@@ -1,0 +1,108 @@
+{
+  "app": {
+    "title": "The Draw"
+  },
+  "screens": {
+    "title": {
+      "primaryAction": "今日のカードを引く",
+      "alreadyDrawn": "今日のカードは、もう引きました。\nまた明日、会いましょう。"
+    },
+    "draw": {
+      "cardBackPlaceholder": "CARD BACK",
+      "cardFrontPlaceholder": "TODAY'S CARD"
+    },
+    "result": {
+      "tapToDismiss": "タップして戻る"
+    }
+  },
+  "cards": {
+    "fool": {
+      "name": "愚者",
+      "message": "今日は、考えすぎなくていい。\n直感のままに、一歩踏み出してみて。"
+    },
+    "the_magician": {
+      "name": "魔術師",
+      "message": "必要なものは、すでに手の中にある。\nあとは、使う意志だけ。"
+    },
+    "the_high_priestess": {
+      "name": "女教皇",
+      "message": "答えは外ではなく、静かな内側にある。\n今日は、自分の声に耳を傾けて。"
+    },
+    "the_empress": {
+      "name": "女帝",
+      "message": "与えること、受け取ること。\n今日はどちらも、豊かに開いていい。"
+    },
+    "the_emperor": {
+      "name": "皇帝",
+      "message": "感情より、筋道を。\n今日は、地に足をつけて動く日。"
+    },
+    "the_hierophant": {
+      "name": "法王",
+      "message": "誰かの知恵を借りていい。\n学ぶことは、弱さじゃない。"
+    },
+    "the_lovers": {
+      "name": "恋人",
+      "message": "今日の選択は、小さくても大事にして。\n心が向く方を、信じていい。"
+    },
+    "the_chariot": {
+      "name": "戦車",
+      "message": "迷いがあっても、進める。\n方向さえ決めれば、あとは勢いがついてくる。"
+    },
+    "strength": {
+      "name": "力",
+      "message": "力は、声の大きさじゃない。\n今日は、穏やかな強さを信じて。"
+    },
+    "the_hermit": {
+      "name": "隠者",
+      "message": "群れなくていい日もある。\n今日は、一人の時間を大切に。"
+    },
+    "wheel_of_fortune": {
+      "name": "運命の輪",
+      "message": "流れが変わろうとしている。\n抗わず、波に乗る準備をして。"
+    },
+    "justice": {
+      "name": "正義",
+      "message": "言い訳より、事実を見て。\n今日は、公平な目で自分を見る日。"
+    },
+    "the_hanged_man": {
+      "name": "吊られた男",
+      "message": "今は動かない方がいいかもしれない。\n待つことも、立派な選択。"
+    },
+    "death": {
+      "name": "死神",
+      "message": "終わりは、怖くない。\n手放した先に、新しいものが来る。"
+    },
+    "temperance": {
+      "name": "節制",
+      "message": "急がなくていい。\n少しずつ、丁寧に混ぜていく日。"
+    },
+    "the_devil": {
+      "name": "悪魔",
+      "message": "縛られていると思っているそれ、\n本当に外せないか、もう一度見てみて。"
+    },
+    "the_tower": {
+      "name": "塔",
+      "message": "崩れるものは、崩れていい。\nその後に残るものが、本物。"
+    },
+    "the_star": {
+      "name": "星",
+      "message": "うまくいかない日が続いても、\n今日は静かに、希望を持っていい。"
+    },
+    "the_moon": {
+      "name": "月",
+      "message": "見えないものに、不安になる日かもしれない。\nでも、月は毎晩ちゃんと出ている。"
+    },
+    "the_sun": {
+      "name": "太陽",
+      "message": "素直に輝くほど、喜びはまっすぐ届きます。"
+    },
+    "judgment": {
+      "name": "審判",
+      "message": "もう一度立ち上がる力が、今のあなたにはあります。"
+    },
+    "the_world": {
+      "name": "世界",
+      "message": "積み重ねたものが実を結び、ひとつの完成へ向かいます。"
+    }
+  }
+}

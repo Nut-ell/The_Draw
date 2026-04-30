@@ -1,0 +1,6 @@
+{
+  "appId": "com.hinode.thedraw",
+  "appName": "The Draw",
+  "webDir": "dist",
+  "bundledWebRuntime": false
+}

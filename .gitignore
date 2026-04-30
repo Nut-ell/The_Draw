@@ -1,0 +1,25 @@
+node_modules/
+dist/
+
+# Local tooling
+.idea/
+.claude/
+.codex-temp/
+.gradle-home/
+.gradle-home-aab/
+
+# Logs
+*.log
+
+# Android local/build artifacts
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+android/keystore.properties
+android/*.jks
+android/*.keystore
+
+# OS files
+.DS_Store
+Thumbs.db

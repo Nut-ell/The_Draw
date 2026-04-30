@@ -1,0 +1,108 @@
+{
+  "app": {
+    "title": "The Draw"
+  },
+  "screens": {
+    "title": {
+      "primaryAction": "Draw today's card",
+      "alreadyDrawn": "You've already drawn today.\nCome back tomorrow."
+    },
+    "draw": {
+      "cardBackPlaceholder": "CARD BACK",
+      "cardFrontPlaceholder": "TODAY'S CARD"
+    },
+    "result": {
+      "tapToDismiss": "Tap to close"
+    }
+  },
+  "cards": {
+    "fool": {
+      "name": "The Fool",
+      "message": "You don't need to overthink today.\nTrust your instincts and take one step forward."
+    },
+    "the_magician": {
+      "name": "The Magician",
+      "message": "Everything you need is already in your hands.\nAll that's left is the will to use it."
+    },
+    "the_high_priestess": {
+      "name": "The High Priestess",
+      "message": "The answer lies not outside, but in quiet stillness within.\nListen to your own voice today."
+    },
+    "the_empress": {
+      "name": "The Empress",
+      "message": "Giving and receiving -- today, let both flow freely."
+    },
+    "the_emperor": {
+      "name": "The Emperor",
+      "message": "Follow logic over emotion today.\nStay grounded and move with intention."
+    },
+    "the_hierophant": {
+      "name": "The Hierophant",
+      "message": "It's okay to seek wisdom from others.\nLearning is never weakness."
+    },
+    "the_lovers": {
+      "name": "The Lovers",
+      "message": "Even small choices matter today.\nTrust where your heart is pointing."
+    },
+    "the_chariot": {
+      "name": "The Chariot",
+      "message": "You can move forward even through doubt.\nDecide your direction -- momentum will follow."
+    },
+    "strength": {
+      "name": "Strength",
+      "message": "Strength isn't about being loud.\nTrust in your quiet, steady power today."
+    },
+    "the_hermit": {
+      "name": "The Hermit",
+      "message": "Some days are meant for solitude.\nTreasure your time alone today."
+    },
+    "wheel_of_fortune": {
+      "name": "Wheel of Fortune",
+      "message": "The tide is turning.\nDon't resist -- prepare to ride the wave."
+    },
+    "justice": {
+      "name": "Justice",
+      "message": "Look at facts, not excuses.\nToday, see yourself with honest eyes."
+    },
+    "the_hanged_man": {
+      "name": "The Hanged Man",
+      "message": "Sometimes stillness is the right move.\nWaiting is a valid choice."
+    },
+    "death": {
+      "name": "Death",
+      "message": "Endings aren't frightening.\nWhat you release makes room for what's next."
+    },
+    "temperance": {
+      "name": "Temperance",
+      "message": "There's no need to rush.\nToday is for blending things slowly and carefully."
+    },
+    "the_devil": {
+      "name": "The Devil",
+      "message": "That thing you think is binding you --\nlook again. Can it really not be removed?"
+    },
+    "the_tower": {
+      "name": "The Tower",
+      "message": "Let what must fall, fall.\nWhat remains after is what's real."
+    },
+    "the_star": {
+      "name": "The Star",
+      "message": "Even after difficult days,\nit's okay to hold on to quiet hope."
+    },
+    "the_moon": {
+      "name": "The Moon",
+      "message": "You may feel unsettled by what's unseen.\nBut the moon rises every night, without fail."
+    },
+    "the_sun": {
+      "name": "The Sun",
+      "message": "Let yourself shine plainly and joy will answer in kind."
+    },
+    "judgment": {
+      "name": "Judgment",
+      "message": "You already have the strength to rise again in a clearer way."
+    },
+    "the_world": {
+      "name": "The World",
+      "message": "What you have built is ready to come together in full."
+    }
+  }
+}
